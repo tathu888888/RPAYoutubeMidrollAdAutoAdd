@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+client_secret*.json
+token.json
+token.pickle
+credentials.json
+__pycache__/
+.venv/
+venv/
+*.log

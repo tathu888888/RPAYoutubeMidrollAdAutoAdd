@@ -1,0 +1,188 @@
+{
+  "ok": true,
+  "url": "https://studio.youtube.com/video/INEAqS7O-XU/monetization/ads",
+  "title": "収益を得る方法 - YouTube Studio",
+  "controls": [
+    {
+      "tag": "ytcp-icon-button",
+      "name": "メニューを展開",
+      "aria": "メニューを展開",
+      "checked": null
+    },
+    {
+      "tag": "a",
+      "name": "YouTube Studio ダッシュボード",
+      "aria": null,
+      "checked": null
+    },
+    {
+      "tag": "ytcp-button",
+      "name": "ナビゲーションをスキップ",
+      "aria": null,
+      "checked": null
+    },
+    {
+      "tag": "button",
+      "name": "ナビゲーションをスキップ",
+      "aria": "ナビゲーションをスキップ",
+      "checked": null
+    },
+    {
+      "tag": "ytcp-icon-button",
+      "name": "検索",
+      "aria": "検索",
+      "checked": null
+    },
+    {
+      "tag": "ytcp-icon-button",
+      "name": "ヘルプ",
+      "aria": "ヘルプ",
+      "checked": null
+    },
+    {
+      "tag": "ytcp-icon-button",
+      "name": "通知",
+      "aria": "通知",
+      "checked": null
+    },
+    {
+      "tag": "button",
+      "name": "Ask Studio",
+      "aria": "Ask Studio",
+      "checked": null
+    },
+    {
+      "tag": "ytcp-button",
+      "name": "作成",
+      "aria": null,
+      "checked": null
+    },
+    {
+      "tag": "button",
+      "name": "作成",
+      "aria": "作成",
+      "checked": null
+    },
+    {
+      "tag": "button",
+      "name": "Account",
+      "aria": "Account",
+      "checked": null
+    },
+    {
+      "tag": "a",
+      "name": "チャンネルのコンテンツ",
+      "aria": "チャンネルのコンテンツ",
+      "checked": null
+    },
+    {
+      "tag": "a",
+      "name": "詳細",
+      "aria": null,
+      "checked": null
+    },
+    {
+      "tag": "a",
+      "name": "インサイト",
+      "aria": null,
+      "checked": null
+    },
+    {
+      "tag": "a",
+      "name": "エディタ",
+      "aria": null,
+      "checked": null
+    },
+    {
+      "tag": "a",
+      "name": "コメント",
+      "aria": null,
+      "checked": null
+    },
+    {
+      "tag": "a",
+      "name": "言語",
+      "aria": null,
+      "checked": null
+    },
+    {
+      "tag": "a",
+      "name": "収益化",
+      "aria": null,
+      "checked": null
+    },
+    {
+      "tag": "a",
+      "name": "申し立て",
+      "aria": null,
+      "checked": null
+    },
+    {
+      "tag": "a",
+      "name": "クリップとショート動画",
+      "aria": null,
+      "checked": null
+    },
+    {
+      "tag": "tp-yt-paper-icon-item",
+      "name": "設定",
+      "aria": null,
+      "checked": null
+    },
+    {
+      "tag": "tp-yt-paper-icon-item",
+      "name": "フィードバックを送信",
+      "aria": null,
+      "checked": null
+    },
+    {
+      "tag": "ytcp-button",
+      "name": "変更を元に戻す",
+      "aria": null,
+      "checked": null
+    },
+    {
+      "tag": "button",
+      "name": "変更を元に戻す",
+      "aria": "変更を元に戻す",
+      "checked": null
+    },
+    {
+      "tag": "ytcp-button",
+      "name": "保存",
+      "aria": null,
+      "checked": null
+    },
+    {
+      "tag": "button",
+      "name": "保存",
+      "aria": "保存",
+      "checked": null
+    }
+  ],
+  "snippets": [],
+  "editorRoots": 0,
+  "editorRootTags": [],
+  "editorRows": 0,
+  "editorRowSamples": [],
+  "slotTimes": [],
+  "slotScan": {
+    "roots": 0,
+    "source": "none",
+    "count": 0,
+    "rows": 0,
+    "values": [],
+    "scan": {
+      "mode": "legacy",
+      "rows": 0,
+      "usable": 0,
+      "bad": []
+    },
+    "elements": []
+  },
+  "adBreakText": [],
+  "allTimeInputs": [],
+  "timeInputDetails": [],
+  "phase": "midroll_section_missing_skipped",
+  "time": "2026-11-26T08:43:36"
+}
